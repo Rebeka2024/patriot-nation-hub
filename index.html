@@ -8,6 +8,7 @@
     <title>Patriot Nation Hub</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 
@@ -47,9 +48,11 @@ Representing New England football through history,
 players, and unforgettable moments.
 </p>
 
-<button>
+<button id="patriotButton">
 Go Patriots!
 </button>
+
+<p id="message"></p>
 
 </section>
 
@@ -156,23 +159,29 @@ A leader known for special teams excellence.
 
 <section id="fans">
 
-
 <h2>Fan Zone</h2>
 
 <p>
-Why do you love the Patriots?
+Who is your favorite Patriots player?
 </p>
 
 
-<textarea placeholder="Write your message..."></textarea>
-
-
-<br>
-
-
-<button>
-Submit
+<button class="vote" data-player="Tom Brady">
+Tom Brady
 </button>
+
+
+<button class="vote" data-player="Rob Gronkowski">
+Rob Gronkowski
+</button>
+
+
+<button class="vote" data-player="Julian Edelman">
+Julian Edelman
+</button>
+
+
+<h3 id="voteResult"></h3>
 
 
 </section>

@@ -1,34 +1,31 @@
-# 🏈 Patriot Nation Hub
+# 🏈 Patriots Fan Website
 
-A fan-made website created for New England Patriots fans. This project showcases my front-end development skills by building a responsive sports-themed website using HTML and CSS.
+A simple interactive website built around the New England Patriots and their fans.
 
-The goal of this project was to practice creating a structured website layout, designing a user-friendly interface, and applying modern web development fundamentals.
+## What It Does
 
----
+- Displays Patriots-themed content
+- Includes interactive buttons
+- Allows users to vote for players
+- Displays live vote results
+- Adjusts the layout for smaller screens
 
-## 🚀 Features
+## Built With
 
-- 🏈 Patriots-themed landing page
-- 📖 Team history section
-- ⭐ Legendary player showcase
-- 🎮 Interactive fan zone section
-- 📋 Game day checklist
-- 📱 Responsive design for different screen sizes
-- 🎨 Custom styling inspired by New England Patriots colors
+HTML · CSS · JavaScript
 
----
+## Example
 
-## 🛠️ Technologies Used
+```text
+🏈 Patriots Fan Website
 
-### Front-End
+Let's Go Pats!
 
-- HTML5
-- CSS3
-- JavaScript
+Fan Voting
 
-### Development Tools
+Tom Brady
+Rob Gronkowski
+Julian Edelman
 
-- Visual Studio Code
-- GitHub
-
-
+Tom Brady currently has 1 vote(s)! ⭐
+```
